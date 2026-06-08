@@ -1,0 +1,19 @@
+Date   : 2026-02-17  (Tuesday)
+Topics :
+  - Streamlit Tab Layout Design
+  - Two-Strategy Tab Architecture
+  - Stage 1 and Stage 2 Section Headers
+
+What We Did:
+
+Designed the overall Streamlit application layout. Used st.tabs() to create two
+top-level tabs: 'Swing & Intraday Strategy' and 'Fundamental & Momentum
+Strategy'. Each tab is self-contained with its own input forms, output previews,
+and download buttons.  Within each tab, divided the UI into Stage 1 (data
+pipeline / scan) and Stage 2 (portfolio simulation) sections using st.header()
+dividers. This progressive disclosure pattern guides the user through the
+workflow: run Stage 1 first to generate the candidate list, then Stage 2 to
+simulate the portfolio.  Added placeholder containers using st.empty() and
+container() to allow dynamic content refresh without page flicker. When a Stage
+2 run completes, the placeholder is cleared and re-filled with the preview —
+rather than appending below the form, which would cause layout clutter.

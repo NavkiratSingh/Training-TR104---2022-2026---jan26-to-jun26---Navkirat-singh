@@ -1,0 +1,16 @@
+Date   : 2026-05-06  (Wednesday)
+Topics :
+  - JSON Data
+  - API Response Structure
+  - Request Parameters
+  - Testing Techniques
+
+What We Did:
+
+Studied JSON as the primary data exchange format used in REST APIs and explored
+common response structures returned by web services. Learned how request
+parameters influence API behavior and affect returned results.  Reviewed
+techniques for validating response content and identifying inconsistencies in
+returned data. Participated in practical exercises involving API requests and
+response verification.  The session strengthened understanding of API data
+structures and improved skills related to backend testing and validation.

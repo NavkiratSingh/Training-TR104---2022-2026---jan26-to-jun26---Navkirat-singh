@@ -1,0 +1,16 @@
+Date   : 2026-05-15  (Friday)
+Topics :
+  - Backend Testing
+  - Request Validation
+  - Data Verification
+  - Quality Assurance
+
+What We Did:
+
+Learned techniques for backend validation and explored methods for verifying
+data exchanged between application layers. Studied how request parameters affect
+API behavior and influence returned responses.  Performed practical validation
+exercises and reviewed examples of successful and failed transactions. Discussed
+approaches for improving data consistency and ensuring reliable application
+functionality.  The activities provided additional exposure to backend quality
+assurance processes and strengthened API testing skills.

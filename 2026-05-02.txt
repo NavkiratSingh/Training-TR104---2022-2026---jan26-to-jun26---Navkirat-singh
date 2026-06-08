@@ -1,0 +1,17 @@
+Date   : 2026-05-02  (Saturday)
+Topics :
+  - Postman Collections
+  - API Requests
+  - Response Validation
+  - Testing Scenarios
+
+What We Did:
+
+Worked with Postman collections and learned how multiple API requests can be
+organized and executed efficiently. Explored different request types and
+reviewed methods for validating response data returned by APIs.  Studied various
+testing scenarios including positive, negative, and boundary condition testing
+for API endpoints. Discussed the importance of validating response status codes,
+response times, and data consistency.  The practical exercises improved
+familiarity with API testing workflows and strengthened understanding of backend
+quality assurance processes.

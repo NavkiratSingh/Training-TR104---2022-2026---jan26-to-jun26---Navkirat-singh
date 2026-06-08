@@ -1,0 +1,20 @@
+Date   : 2026-01-08  (Thursday)
+Topics :
+  - MACD Indicator
+  - Signal Line Crossover
+  - MACD Histogram Interpretation
+
+What We Did:
+
+Studied the Moving Average Convergence Divergence (MACD) indicator — a trend-
+following momentum tool that shows the relationship between two EMAs of price
+(typically 12-period and 26-period EMA). The MACD line is the difference between
+these two EMAs; the Signal line is a 9-period EMA of the MACD line.  Explored
+the three main signals: (1) MACD line crossing above the signal line is bullish;
+(2) MACD crossing below is bearish; (3) Centerline crossovers (MACD crossing
+zero) signal shifts in the underlying trend direction.  Studied the MACD
+Histogram — the difference between the MACD line and Signal line — which
+visually represents the divergence or convergence between them. Shrinking
+histogram bars before a crossover give early warning of trend change. Compared
+MACD to RSI and noted that MACD is better for trend identification while RSI is
+better for momentum measurement.

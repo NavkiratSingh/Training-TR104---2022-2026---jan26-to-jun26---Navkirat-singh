@@ -1,0 +1,20 @@
+Date   : 2026-03-03  (Tuesday)
+Topics :
+  - Code Refactoring: Helper Function Extraction
+  - DRY Principle Application
+  - Module-Level Constants Organization
+
+What We Did:
+
+Conducted a code refactoring session applying the DRY (Don't Repeat Yourself)
+principle. Identified repeated patterns: symbol normalization, RSI calculation,
+and momentum scoring were each called in multiple places with identical logic.
+Extracted these into the shared helper functions section at the top of the file.
+Reorganized all file path constants into a clearly labeled CONFIG section at the
+top of the script, making it easy to modify paths without searching through
+function bodies. Separated Strategy 1 and Strategy 2 constants with comment
+block headers.  Reviewed function signatures for consistency: all strategy
+functions accept explicit parameters (start dates, thresholds, capital) rather
+than reading global variables, making them testable and cache-friendly with
+st.cache_data. This also clarifies the inputs and outputs of each stage in the
+pipeline.

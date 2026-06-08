@@ -1,0 +1,19 @@
+Date   : 2026-01-13  (Tuesday)
+Topics :
+  - ATR — Average True Range
+  - Volatility-Based Position Sizing
+  - Stop Loss Placement Using ATR
+
+What We Did:
+
+Studied the Average True Range (ATR) — a volatility indicator that measures how
+much an asset moves on average over a given period. The True Range is the
+greatest of: current High minus current Low, absolute value of current High
+minus previous Close, or absolute value of current Low minus previous Close. ATR
+is the moving average of True Range values.  Explored how ATR is used to set
+dynamic stop loss levels — placing stops a multiple of ATR below entry price
+rather than a fixed percentage. This adapts the stop to actual market
+volatility: wider stops during volatile periods, tighter stops during calm
+periods.  Connected ATR to the trailing stop loss mechanism in Strategy 2
+(Fundamental portfolio), where the stop loss is set at a percentage below the
+highest close seen since entry — a simplified ATR-style trailing stop.

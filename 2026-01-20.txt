@@ -1,0 +1,20 @@
+Date   : 2026-01-20  (Tuesday)
+Topics :
+  - Python Environment Setup
+  - Key Libraries: yfinance, pandas, numpy
+  - Project Folder Structure Design
+
+What We Did:
+
+Transitioned from theoretical study to practical implementation. Set up the
+Python development environment with all required libraries: yfinance for market
+data, pandas for data manipulation, numpy for numerical computation, streamlit
+for the web UI, xlsxwriter for Excel output, and dateutil for date arithmetic.
+Designed the project folder structure: a root directory containing the main app,
+input CSV/Excel files (universe, sector classifications), and an outputs/
+subdirectory for all generated files (phase1 through phase5 outputs, portfolio
+matrices, cache files).  Wrote the initial file path constants and configuration
+block at the top of the main script, establishing consistent file naming
+conventions for all intermediate and final outputs. This clean separation of
+inputs, outputs, and script files was a deliberate software engineering decision
+to make the project reproducible.

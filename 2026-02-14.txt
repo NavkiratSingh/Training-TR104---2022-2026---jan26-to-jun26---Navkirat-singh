@@ -1,0 +1,20 @@
+Date   : 2026-02-14  (Saturday)
+Topics :
+  - Decision Log Implementation
+  - Portfolio Diagnostics Tracking
+  - Excel Multi-Sheet Output
+
+What We Did:
+
+Added a comprehensive decision_log list that records every buy and sell action
+with its context: Month, Phase (BUILD/MAINTAIN/ANY), Action type (BUY FILL, BUY
+EXPLORE, BUY EXPLOIT, SELL Force, SELL Trailing SL, SELL DELISTED), Stock
+symbol, CD_Industry, Momentum score, Reason string, and execution Price.  This
+log serves as an audit trail for the portfolio simulation — essential for
+understanding why specific trades were made and for debugging unexpected
+behavior. It allows post-hoc attribution of returns to each decision type.
+Implemented multi-sheet Excel output: the main 'Backtest' sheet contains the
+slot matrix, and the 'Decision_Log' sheet contains the full trade log. Used the
+same xlsxwriter writer object for both sheets. Added the nan_inf_to_errors
+engine option to handle any infinite momentum values gracefully in the Excel
+export.

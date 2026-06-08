@@ -1,0 +1,18 @@
+Date   : 2026-04-15  (Wednesday)
+Topics :
+  - Manual Testing
+  - Test Cases
+  - Test Scenarios
+  - Bug Reporting
+
+What We Did:
+
+Focused on the fundamentals of manual testing and learned how testers validate
+software functionality against business requirements. Studied the difference
+between test scenarios and test cases and understood how each contributes to
+effective software validation.  Practiced creating test cases for sample modules
+and reviewed techniques for improving test coverage. Discussed common testing
+mistakes and learned methods for identifying edge cases that may impact
+application stability.  Also explored bug reporting standards and defect life
+cycle management. Learned how to write clear and reproducible bug reports,
+assign priorities, and communicate issues effectively with development teams.

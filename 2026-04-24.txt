@@ -1,0 +1,17 @@
+Date   : 2026-04-24  (Friday)
+Topics :
+  - Quality Assurance Workflow
+  - Testing Strategies
+  - Defect Analysis
+  - Reporting
+
+What We Did:
+
+Explored different testing strategies used in software projects and discussed
+how quality assurance activities are planned and executed. Reviewed testing
+workflows and understood the importance of maintaining consistency across
+testing cycles.  Analyzed sample defects and discussed methods for identifying
+recurring issues and improvement opportunities. Learned how reporting mechanisms
+help stakeholders monitor software quality and project progress.  The sessions
+provided additional exposure to practical QA activities and strengthened
+understanding of structured software testing methodologies.

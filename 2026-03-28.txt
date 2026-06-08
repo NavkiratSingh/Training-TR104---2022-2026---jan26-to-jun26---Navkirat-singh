@@ -1,0 +1,20 @@
+Date   : 2026-03-28  (Saturday)
+Topics :
+  - Academic Report Final Submission Preparation
+  - References and Citations
+  - GNDEC Formatting Checklist
+
+What We Did:
+
+Prepared the final academic deliverables for GNDEC submission. Assembled the
+final project report in Word (.docx) format following GNDEC's BTech project
+guidelines: A4 paper, Times New Roman 12pt, 1.5 line spacing, chapter-level
+headings, page numbers in footer, certificate page, declaration page,
+acknowledgements, and table of contents.  Compiled references in IEEE citation
+format: yfinance library documentation, pandas documentation, relevant academic
+papers (Jegadeesh & Titman 1993 on momentum, O'Neil's CANSLIM methodology,
+academic papers on Indian equity momentum strategies), and technical analysis
+reference books.  Completed the GNDEC formatting checklist: title page with
+student name, roll number, guide name, department, and year; abstract ≤ 250
+words; figures numbered and captioned; all tables titled; code appendix with
+syntax highlighting.

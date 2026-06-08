@@ -1,0 +1,19 @@
+Date   : 2026-03-06  (Friday)
+Topics :
+  - Output Directory Auto-Creation
+  - os.makedirs with exist_ok
+  - Relative vs Absolute Path Strategy
+
+What We Did:
+
+Reviewed and hardened the file path management strategy. Used
+os.path.dirname(os.path.abspath(__file__)) to get the script's absolute
+directory as SCRIPT_DIR, then constructed all paths relative to it. This ensures
+the script works correctly regardless of the working directory from which it is
+launched.  Used os.makedirs(OUTPUT_DIR, exist_ok=True) to auto-create the
+outputs directory if it doesn't exist, eliminating a common first-run failure.
+Extended this pattern to ensure the outputs directory is created before any
+pipeline function attempts to write files.  Considered and rejected using
+pathlib.Path objects (more Pythonic) in favour of os.path string operations for
+broader compatibility and simpler string formatting when building file names
+with f-strings.

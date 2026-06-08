@@ -1,0 +1,21 @@
+Date   : 2026-03-10  (Tuesday)
+Topics :
+  - Phase 5 Candidate Pool Construction
+  - 35-Month Lookback Filter
+  - unlocked_universe Logic
+
+What We Did:
+
+Reviewed and documented the candidate pool construction in Phase 5's monthly
+loop. The valid_pool is built from two filters applied sequentially: (1) the
+unlocked_universe filter — only consider stocks whose Buy_Month in the Phase 4
+output is on or before the current simulation month (preventing lookahead bias);
+(2) the TOTAL_LOOKBACK filter — require at least 35 months of price history to
+compute a meaningful 12-month momentum score.  The current_close > past_close
+trend filter (comparing close 35 months ago) acts as a long-term uptrend check,
+ensuring candidates are in a structural uptrend over a 3-year horizon rather
+than just showing short-term momentum.  Confirmed that the unlocked_universe
+concept is essential for backtest validity: without it, the simulation would use
+the Phase 4 'best entry point' knowledge (which looks at the full scan period)
+to select stocks retroactively — a form of lookahead bias that would
+artificially inflate backtest returns.

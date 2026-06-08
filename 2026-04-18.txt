@@ -1,0 +1,18 @@
+Date   : 2026-04-18  (Saturday)
+Topics :
+  - Requirement Analysis
+  - Test Planning
+  - Risk Assessment
+  - QA Documentation
+
+What We Did:
+
+The day focused on understanding the importance of requirement analysis and test
+planning in software quality assurance. Learned how a well-defined testing
+strategy helps teams achieve better coverage and reduce project risks.  Studied
+risk assessment techniques used to identify critical functionalities requiring
+additional testing attention. Discussed how business impact, complexity, and
+user interactions influence testing priorities during project execution.
+Reviewed various QA documents and reporting formats used to track testing
+progress. The activities enhanced understanding of planning, organization, and
+documentation practices essential for successful software testing projects.

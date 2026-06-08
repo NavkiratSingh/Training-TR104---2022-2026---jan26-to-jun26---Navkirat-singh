@@ -1,0 +1,21 @@
+Date   : 2026-02-24  (Tuesday)
+Topics :
+  - End-to-End Pipeline Testing
+  - Phase 1 Output Validation
+  - Buy Price Calculation Verification
+
+What We Did:
+
+Conducted a full end-to-end test of the Strategy 1 pipeline using a 2-year scan
+window (2020-01 to 2022-01) on the full NSE Top 500 universe. Validated Phase 1
+output by manually checking 10 randomly selected breakout signals against
+TradingView charts.  Verified the buy price calculation: buy_price =
+max(df_resampled.iloc[t]['Open'], max_base_close). This takes the greater of the
+breakout month's open price and the base's highest close — approximating a buy-
+stop order above resistance. Cross-checked this logic against the breakout
+definition to confirm it correctly represents the price at which a trader would
+enter above the base high.  Found and fixed a subtle bug: when the scan range
+includes the most recent month and yfinance data is incomplete for that month
+(the month hasn't closed yet), the resampled Close for that month represents a
+mid-month price. Added a note to the documentation that scan end dates should be
+at least one month behind the current date.

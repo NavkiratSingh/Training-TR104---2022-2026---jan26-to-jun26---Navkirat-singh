@@ -1,0 +1,19 @@
+Date   : 2026-02-18  (Wednesday)
+Topics :
+  - draw_stage1_previews() Helper Function
+  - st.tabs() for Phase Outputs
+  - CSV Download Buttons
+
+What We Did:
+
+Implemented the draw_stage1_previews() helper function to display all four Phase
+output CSVs in a tabbed preview panel. Used st.tabs() with four tabs: Phase 1
+Raw, Phase 2 Target, Phase 3 Momentum, Phase 4 Final. Each tab shows the first
+100 rows of its CSV with the full row count in a caption.  Added
+st.download_button() for each phase output, allowing users to download the CSV
+directly from the browser. Used unique key parameters (key='dl_{fn}') to avoid
+Streamlit's duplicate widget ID error when the same download button is rendered
+in multiple code paths (submit vs idle state).  Used os.path.exists() checks
+before attempting to read each file — if a phase output doesn't exist yet
+(pipeline hasn't been run), the tab shows an informational message rather than
+an error.

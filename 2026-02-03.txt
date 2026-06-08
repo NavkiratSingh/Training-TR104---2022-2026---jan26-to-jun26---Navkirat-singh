@@ -1,0 +1,20 @@
+Date   : 2026-02-03  (Tuesday)
+Topics :
+  - Excel Matrix Output with xlsxwriter
+  - Yellow Highlighting for New Entries
+  - Freeze Panes and Column Sizing
+
+What We Did:
+
+Implemented the Excel output for Phase 5 using xlsxwriter. The portfolio matrix
+has slots as rows and months as columns — a visual format that makes it easy to
+trace which stock occupied each slot at any point in time, and to spot entries
+and exits at a glance.  Created multiple cell formats: yellow_fmt for newly
+bought positions (using the highlight_mask), normal_fmt for existing holdings,
+currency_fmt for the PORTFOLIO_TOTAL row, header_fmt for column headers, and
+label_fmt for row labels. Used workbook.add_format() with bg_color, border,
+text_wrap, and valign settings.  Applied worksheet.freeze_panes(1, 1) to lock
+the header row and label column in place during scrolling — essential for
+navigating a wide multi-year matrix. Set column widths explicitly: 20 units for
+the label column and 25 units for each date column. Also added SOLD_THIS_MONTH
+and BOUGHT_THIS_MONTH summary rows.

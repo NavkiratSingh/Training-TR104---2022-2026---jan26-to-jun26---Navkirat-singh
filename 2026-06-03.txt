@@ -1,0 +1,17 @@
+Date   : 2026-06-03  (Wednesday)
+Topics :
+  - Defect Management
+  - Bug Tracking
+  - Verification Process
+  - Project QA
+
+What We Did:
+
+Learned more about defect management processes and reviewed workflows used for
+tracking software issues throughout their lifecycle. Examined examples of defect
+reports and discussed effective communication practices for issue resolution.
+Participated in verification activities to confirm fixes implemented by
+developers. Reviewed testing evidence and ensured that resolved issues no longer
+affected application functionality.  The activities provided valuable insight
+into maintaining software quality through structured defect management
+procedures.

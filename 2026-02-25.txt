@@ -1,0 +1,21 @@
+Date   : 2026-02-25  (Wednesday)
+Topics :
+  - Phase 5 Simulation Validation
+  - Portfolio Value Tracking
+  - Slot State Consistency Checks
+
+What We Did:
+
+Validated the Phase 5 portfolio simulation by running it on the same 2020-2022
+period and manually tracing the slot states for the first six months. Verified
+that: (1) slots[i]['shares'] × current_price = slots[i]['value'] at every month-
+end; (2) PORTFOLIO_TOTAL equals the sum of all slot values plus any cash held in
+empty slots; (3) newly bought slots appear in the BOUGHT_THIS_MONTH summary with
+correct prices.  Identified and fixed a cash tracking issue: when a slot is
+empty (no holding), slot_capital[i] should retain the cash value from the last
+sale (or initial_cap if never filled). Confirmed that slot_capital is updated
+correctly on every sell event and is used as the investment amount for the next
+buy in that slot.  Also validated the activation logic: confirmed that the
+simulation correctly waits until valid_pool reaches act_thresh before deploying
+any capital, and that all slots are filled simultaneously on the activation
+month.

@@ -1,0 +1,20 @@
+Date   : 2026-03-12  (Thursday)
+Topics :
+  - count_industry() Lambda for Concentration Limit
+  - max_ind Parameter Enforcement
+  - Position Sizing Constraints
+
+What We Did:
+
+Implemented the count_industry() helper function within
+run_fundamental_portfolio(): returns the count of currently held stocks whose
+CD_Industry matches a given industry string. This is called during the EXPLOIT
+candidate selection to enforce the max_ind concentration limit — no more than
+max_ind stocks from the same CD_Industry in the portfolio at once.  The check is
+applied in the candidate filtering step: maintain_pool candidates are filtered
+by maintain_pool['CD_Industry'].apply(lambda x: count_industry(x) < max_ind)
+before selection. This prevents the portfolio from becoming over-concentrated in
+a single sector during a sector-driven bull run.  Tested the constraint with
+max_ind=2 on a period where FMCG stocks dominated momentum signals, confirming
+that the constraint correctly limited FMCG exposure and forced the EXPLORE mode
+to find sectors with fewer than 2 holdings.

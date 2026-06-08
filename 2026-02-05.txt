@@ -1,0 +1,21 @@
+Date   : 2026-02-05  (Thursday)
+Topics :
+  - Sector Classification Architecture
+  - Three-Source Sector System
+  - ACE Equity, Screener.in, Tijori Finance
+
+What We Did:
+
+Designed the three-source sector classification system used for sector trigger
+logic. Indian stocks are classified differently by different data providers,
+each with its own taxonomy depth and coverage. Using three independent sources
+creates more robust sector signals.  The three sources are: CD_Industry and
+CD_Sub_Industry from ACE Equity (a professional Indian financial data service);
+Industry_Group and Industry from Screener.in (merged via NSE Code); and segment
+from Tijori Finance (merged via BSE code). The SECTOR.xlsx,
+Screener_industries.csv, and Tijori_industries.xlsx files provide these
+classifications.  Implemented the three-way merge in the fundamental pipeline:
+first merge SECTOR.xlsx with Screener data on NSE symbol, then merge the result
+with Tijori data on BSE code. This produces a master metadata table with all
+three classification systems for each stock, stored in the intermediate
+merged_historical_data.xlsx file.

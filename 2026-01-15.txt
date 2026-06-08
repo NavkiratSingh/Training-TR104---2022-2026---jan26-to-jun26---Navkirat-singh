@@ -1,0 +1,18 @@
+Date   : 2026-01-15  (Thursday)
+Topics :
+  - OBV — On-Balance Volume
+  - Accumulation and Distribution
+  - Volume Precedes Price Principle
+
+What We Did:
+
+Studied On-Balance Volume (OBV) — a cumulative volume indicator that adds volume
+on up days and subtracts volume on down days. The absolute value of OBV is less
+important than its trend and divergences with price.  Explored the principle
+that 'volume precedes price' — institutional accumulation (buying large
+quantities quietly) shows up in rising OBV before price breakout. Similarly,
+distribution (large-scale selling) shows in falling OBV even as price holds up
+temporarily.  Studied OBV divergence: when price makes new lows but OBV holds
+steady or rises, it signals accumulation and a potential bottom. This concept
+reinforced the importance of volume confirmation in the breakout detection logic
+— high turnover at breakout is a required filter in Phase 1.

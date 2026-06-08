@@ -1,0 +1,16 @@
+Date   : 2026-05-18  (Monday)
+Topics :
+  - Defect Verification
+  - Retesting
+  - Regression Validation
+  - Project QA
+
+What We Did:
+
+Worked on defect verification and retesting activities to confirm that
+previously reported issues had been resolved successfully. Executed regression
+validation checks to ensure that recent fixes had not introduced new problems.
+Reviewed testing results and discussed observations with team members. Learned
+how verification activities contribute to maintaining software quality and
+preventing recurring issues.  The practical exercises strengthened understanding
+of quality assurance workflows and software validation techniques.

@@ -1,0 +1,19 @@
+Date   : 2026-01-14  (Wednesday)
+Topics :
+  - Stochastic Oscillator
+  - Fast vs Slow Stochastic
+  - Divergence Signals
+
+What We Did:
+
+Studied the Stochastic Oscillator — a momentum indicator comparing a security's
+closing price to its price range over a given period. The %K line measures where
+the current close falls within the high-low range; the %D line is a 3-period SMA
+of %K. Values range from 0 to 100.  Explored Fast Stochastic (raw %K and its
+3-period SMA) vs Slow Stochastic (smoothed version, less noisy). Like RSI,
+readings above 80 suggest overbought and below 20 suggest oversold conditions,
+but with different sensitivity characteristics.  Studied Stochastic divergence —
+when price makes a new high but Stochastic does not, signaling weakening
+momentum and potential reversal. Compared Stochastic to RSI in terms of
+responsiveness and false signal frequency, concluding that RSI was more suitable
+for the project's monthly timeframe.

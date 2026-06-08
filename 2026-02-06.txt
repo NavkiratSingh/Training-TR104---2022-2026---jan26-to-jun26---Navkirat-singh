@@ -1,0 +1,20 @@
+Date   : 2026-02-06  (Friday)
+Topics :
+  - Market Cap Calculation and Historical Market Cap
+  - Shares Outstanding from yfinance
+  - Min Market Cap Filter Logic
+
+What We Did:
+
+Implemented historical market cap calculation for Strategy 2. Market Cap = Price
+× Shares Outstanding. The shares outstanding figure is fetched from yfinance's
+Ticker.info dictionary (sharesOutstanding key) and held constant — yfinance does
+not provide historical shares outstanding, so a simplifying assumption is made.
+Fetched historical monthly closing prices for five specific target periods
+(2012-02, 2016-06, 2020-03, 2022-06, 2026-02) to compute approximate historical
+market caps at key market cycle inflection points. Stored these as
+Market_Cap_{period} columns in the merged_historical_data.xlsx file.
+Implemented the min_mcap filter: each month, a stock is only considered if its
+current price × shares_outstanding exceeds the minimum market cap threshold
+(default ₹500 crore). This filter excludes micro-caps with insufficient
+liquidity for institutional-grade trading.

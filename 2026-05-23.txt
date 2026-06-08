@@ -1,0 +1,17 @@
+Date   : 2026-05-23  (Saturday)
+Topics :
+  - Monthly QA Review
+  - API Testing
+  - Defect Management
+  - Knowledge Consolidation
+
+What We Did:
+
+Concluded the week's activities by reviewing major concepts covered during API
+testing and quality assurance sessions. Revisited topics including request
+validation, response verification, automation basics, and defect management.
+Participated in discussions aimed at consolidating learning and clarifying
+remaining doubts. Reviewed practical examples encountered during project
+activities and reflected on improvements achieved throughout the training
+process.  The review session strengthened overall understanding of backend
+testing concepts and prepared for upcoming project assignments.

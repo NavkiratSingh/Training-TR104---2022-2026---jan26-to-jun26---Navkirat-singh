@@ -1,0 +1,20 @@
+Date   : 2026-03-17  (Tuesday)
+Topics :
+  - Project Synopsis Document Preparation
+  - GNDEC Submission Format Requirements
+  - Abstract and Objective Writing
+
+What We Did:
+
+Prepared the formal project synopsis document for GNDEC submission under the
+project title 'PortfolioX'. The synopsis follows the standard BTech final year
+project format: Cover Page, Abstract, Introduction, Problem Statement,
+Objectives, Methodology, Expected Outcomes, and References.  Wrote the Abstract:
+a 150-word summary capturing the core idea — an algorithmic backtesting engine
+for NSE Top 500 stocks implementing a five-phase pipeline combining technical
+breakout detection, momentum scoring, and fundamental quality filters, presented
+through a Streamlit web interface.  Defined the three primary objectives: (1)
+Build a reproducible multi-phase backtesting pipeline for NSE equity data; (2)
+Implement a composite momentum scoring system with sector trigger logic; (3)
+Develop an interactive portfolio simulation with configurable risk management
+(trailing stop loss).

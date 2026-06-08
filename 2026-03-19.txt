@@ -1,0 +1,20 @@
+Date   : 2026-03-19  (Thursday)
+Topics :
+  - Midterm Progress Report Writing
+  - Results Tables and Charts
+  - Quantitative Performance Summary
+
+What We Did:
+
+Prepared the midterm progress report documenting results to date. Included: (1)
+a results table showing backtested returns for the top 20 breakout signals from
+Phase 4, with buy price, sell price, return percentage, and base age; (2)
+portfolio simulation summary table with monthly portfolio values, number of
+positions held, and monthly return; (3) sector distribution of portfolio
+holdings.  Formatted all tables for GNDEC docx submission standards: proper
+table borders, header row shading, numeric columns right-aligned. Used
+xlsxwriter to generate the tables before copying formatted content to the Word
+document.  Wrote the Discussion section analyzing key findings: positive
+correlation between base age and return, effectiveness of the sector trigger in
+concentrating exposure to leading sectors, and the risk-adjusted advantage of
+the trailing stop loss variant in high-volatility periods.

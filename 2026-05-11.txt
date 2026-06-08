@@ -1,0 +1,19 @@
+Date   : 2026-05-11  (Monday)
+Topics :
+  - API Automation
+  - Postman Testing
+  - Validation Scripts
+  - Quality Assurance
+
+What We Did:
+
+The day focused on extending API testing knowledge through automation concepts
+and validation scripts. Learned how automated checks can reduce repetitive
+manual efforts and improve the consistency of testing activities.  Worked with
+Postman collections and explored methods for validating response data using
+assertions. Discussed best practices for creating reusable test cases and
+maintaining test reliability across multiple executions.  Participated in
+project-related discussions and reviewed testing outcomes from previous
+exercises. The activities strengthened understanding of API automation
+fundamentals and highlighted the importance of efficient testing processes in
+modern software development.

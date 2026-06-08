@@ -1,0 +1,16 @@
+Date   : 2026-05-21  (Thursday)
+Topics :
+  - API Testing Practice
+  - Automation Concepts
+  - Validation Scripts
+  - Project Work
+
+What We Did:
+
+Continued practical API testing exercises and explored additional automation
+concepts for improving efficiency. Reviewed validation scripts and learned how
+automated checks can be integrated into testing workflows.  Worked on project-
+related activities and addressed comments identified during earlier reviews.
+Discussed opportunities for improving test coverage and ensuring reliable
+application behavior.  The session combined practical implementation with
+theoretical learning, strengthening both technical and analytical skills.

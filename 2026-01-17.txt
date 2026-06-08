@@ -1,0 +1,20 @@
+Date   : 2026-01-17  (Saturday)
+Topics :
+  - NSE Market Structure
+  - NSE Top 500 Universe Definition
+  - Index Rebalancing Logic
+
+What We Did:
+
+Shifted focus from pure indicator study to understanding the target market
+structure. Studied the National Stock Exchange (NSE) of India — Asia's largest
+derivatives exchange and India's primary equity market. Understood the
+difference between BSE and NSE, and why NSE was chosen for the project (higher
+liquidity, better data availability via yfinance .NS suffix).  Explored the NSE
+Top 500 universe — stocks ranked by free-float market capitalization. Studied
+how NIFTY 500 constituents are reviewed semi-annually and how a dynamic universe
+(stocks entering/exiting the index over time) must be maintained to avoid
+survivorship bias in backtesting.  This led to the design of the
+monthly_universe_main.csv file — a time-stamped list of which stocks were in the
+universe each month, ensuring the backtest only considers stocks that were
+actually eligible and liquid at each point in time.

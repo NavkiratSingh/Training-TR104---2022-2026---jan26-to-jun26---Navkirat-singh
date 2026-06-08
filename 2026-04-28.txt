@@ -1,0 +1,17 @@
+Date   : 2026-04-28  (Tuesday)
+Topics :
+  - Defect Tracking
+  - Bug Verification
+  - Retesting
+  - QA Workflow
+
+What We Did:
+
+Learned the process of defect tracking and understood how reported issues move
+through various stages before closure. Reviewed examples of bug verification and
+retesting activities performed after developers implement fixes.  Discussed
+common challenges faced during testing and explored methods for documenting
+testing evidence effectively. Participated in project-related QA discussions and
+reviewed examples of defect management workflows.  The session provided
+practical exposure to issue resolution processes and strengthened understanding
+of quality assurance responsibilities within software teams.

@@ -1,0 +1,20 @@
+Date   : 2026-05-01  (Friday)
+Topics :
+  - API Fundamentals
+  - API Testing
+  - REST vs SOAP
+  - HTTP Status Codes
+  - Postman Tool
+
+What We Did:
+
+The day focused on understanding Application Programming Interfaces (APIs) and
+their role in software communication. Learned the differences between REST and
+SOAP architectures and explored common HTTP methods used in modern web
+applications.  Studied HTTP status codes and understood how they help identify
+successful responses, client-side issues, and server-side failures. Explored the
+Postman tool and learned how it is used for sending requests, validating
+responses, and performing API testing.  Participated in knowledge transfer
+sessions related to API testing and reviewed practical examples of request-
+response validation. The activities provided a strong foundation for backend
+testing concepts.

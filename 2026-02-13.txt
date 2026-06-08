@@ -1,0 +1,20 @@
+Date   : 2026-02-13  (Friday)
+Topics :
+  - Trailing Stop Loss Implementation
+  - highest_close Tracking per Slot
+  - Cooldown Period After SL Hit
+
+What We Did:
+
+Implemented the trailing stop loss mechanism for Strategy 2's SL variant. Each
+slot tracks highest_close — the highest monthly closing price seen since the
+position was entered. The stop loss threshold is set at highest_close × (1 -
+sl_pct), defaulting to 30% below the peak.  The stop is triggered when the
+monthly Low price (not Close) falls below the stop threshold — using Low ensures
+the stop is checked against the worst intraday price of the month, providing
+more conservative and realistic fill simulation.  On stop loss exit, proceeds
+are calculated as shares × stop_threshold (approximating execution at the stop
+price). The stock is added to cooldown_tracker with a re-entry embargo for
+cooldown_months months, preventing immediate re-purchase of a recently stopped
+stock. The stop_loss_mask records the event for red highlighting in the Excel
+output.

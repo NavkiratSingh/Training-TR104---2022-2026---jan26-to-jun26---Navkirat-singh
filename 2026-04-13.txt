@@ -1,0 +1,26 @@
+Date   : 2026-04-13  (Monday)
+Topics :
+  - Software Testing Approaches
+  - Agile QA Mindset
+  - QA in SDLC
+  - Company Introduction
+  - HRMS Portal
+  - Question Bank Module
+
+What We Did:
+
+The day began with introductory sessions focused on software testing approaches
+and quality assurance practices followed in modern software development. Learned
+about the Agile QA mindset and how testers contribute throughout the Software
+Development Life Cycle (SDLC). Discussed the importance of early defect
+detection, collaboration with development teams, and maintaining software
+quality standards during project execution.  Participated in mentor introduction
+sessions and company induction activities to understand the organization’s
+workflow, policies, and project structure. Laptops and required resources were
+allocated, and the HRMS portal was explored to understand employee management,
+attendance tracking, and organizational processes.  Worked on the Question Bank
+module by reviewing its functionality and understanding the relationships
+between different components. Prepared decision tables, reviewed test cases,
+addressed review comments, and participated in discussions regarding the demo
+roadmap. The activities provided practical exposure to software testing
+processes and project-specific quality assurance tasks.

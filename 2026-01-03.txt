@@ -1,0 +1,18 @@
+Date   : 2026-01-03  (Saturday)
+Topics :
+  - Trend Lines and Trend Channels
+  - Uptrend vs Downtrend Classification
+  - Higher Highs and Higher Lows
+
+What We Did:
+
+Studied trend lines — straight lines drawn on a chart connecting a series of
+price points. An uptrend line connects successive higher lows, while a downtrend
+line connects successive lower highs. The slope and steepness of the trend line
+indicate the momentum of the move.  Learned the formal definitions: an uptrend
+is characterized by higher highs (HH) and higher lows (HL); a downtrend by lower
+highs (LH) and lower lows (LL). Studied trend channels, where a parallel line is
+drawn on the opposite side of the trend line to create a channel that price
+oscillates within.  Applied these concepts to monthly resampled data of NSE
+stocks, observing how long-term trend channels can last for years and serve as
+the structural backbone for swing trading setups.

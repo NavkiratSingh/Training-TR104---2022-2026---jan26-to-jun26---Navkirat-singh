@@ -1,0 +1,17 @@
+Date   : 2026-05-04  (Monday)
+Topics :
+  - API Automation Basics
+  - Postman Scripts
+  - Assertions
+  - Test Execution
+
+What We Did:
+
+Introduced to API automation concepts and explored how Postman can be used
+beyond manual request execution. Learned how assertions help verify response
+values automatically and improve testing efficiency.  Studied basic scripting
+capabilities available within Postman and reviewed examples of automated
+response validation. Practiced creating simple automated checks for API
+endpoints and interpreting execution results.  The session provided an
+introduction to automation-oriented testing techniques and demonstrated how
+repetitive testing tasks can be streamlined.

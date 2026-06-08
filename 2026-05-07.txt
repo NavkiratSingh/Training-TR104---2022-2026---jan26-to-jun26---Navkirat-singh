@@ -1,0 +1,16 @@
+Date   : 2026-05-07  (Thursday)
+Topics :
+  - QA Metrics
+  - Reporting Techniques
+  - Testing Measurements
+  - Project Quality
+
+What We Did:
+
+Learned about QA metrics and their role in measuring software quality and
+testing effectiveness. Explored common metrics such as defect density, test
+coverage, defect leakage, and execution progress.  Discussed how testing reports
+help project stakeholders evaluate quality status and make informed decisions.
+Reviewed examples of reporting formats commonly used in software development
+environments.  The activities provided valuable insight into quality measurement
+practices and software testing performance evaluation.

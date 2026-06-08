@@ -1,0 +1,18 @@
+Date   : 2026-04-30  (Thursday)
+Topics :
+  - Monthly Review
+  - QA Concepts
+  - Testing Practices
+  - Knowledge Consolidation
+
+What We Did:
+
+Concluded the month's training activities by reviewing major quality assurance
+concepts covered throughout April. Revisited testing methodologies, defect
+management practices, test case design techniques, and software quality
+standards.  Participated in discussions focused on consolidating knowledge
+gained during the training period and clarifying doubts related to testing
+workflows and project execution. Reviewed practical examples demonstrating the
+application of testing principles in real-world projects.  The review session
+helped strengthen core QA concepts and prepared for more advanced project-
+related activities in the upcoming month.

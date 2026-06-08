@@ -1,0 +1,19 @@
+Date   : 2026-01-23  (Friday)
+Topics :
+  - Momentum Score Function Design
+  - Weighted Return Formula
+  - Handling NaN in Return Calculations
+
+What We Did:
+
+Designed and implemented the composite Momentum Score function — the core
+ranking metric of the entire project. The formula combines three lookback
+returns: momentum_score = 0.60 × r6 + 0.20 × r3 + 0.20 × r12, where each return
+is calculated as (current_close / close_N_months_ago - 1) × 100.  Implemented
+careful bounds checking: if any of the three lookback periods is unavailable (t
+- months < 0, or NaN price), the function returns NaN rather than a misleading
+partial score. This prevents early data points from generating spurious momentum
+readings.  Also implemented the get_momentum_sim() variant used in portfolio
+simulation — returning -inf instead of NaN when insufficient data exists, so
+that slot comparison logic (finding the weakest holding) can always sort safely
+without pandas NaN comparison issues.

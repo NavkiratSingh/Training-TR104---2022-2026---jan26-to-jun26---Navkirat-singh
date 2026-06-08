@@ -1,0 +1,20 @@
+Date   : 2026-01-31  (Saturday)
+Topics :
+  - Price History Download for Simulation Tickers
+  - Slot Object Data Structure
+  - Timeline Iteration Pattern
+
+What We Did:
+
+Implemented the data download phase of Phase 5: bulk-downloading all candidate
+tickers at once using yf.download() with group_by='ticker', then converting to a
+price_history dictionary mapping each ticker symbol to its monthly closing price
+series.  Designed the slot object as a Python dictionary with keys: stock
+(symbol), shares (fractional shares purchased), price (current price), value
+(current market value), momentum (current composite score). Shares are
+calculated at entry as capital / entry_price, allowing the position value to
+float with price changes each month.  Implemented the main timeline loop: for
+each month in the simulation range, first update all existing holdings with
+current prices and recalculate momentum scores, then scan the universe for new
+candidates, then execute buy/sell decisions. The order of operations is critical
+— updates must happen before decisions.

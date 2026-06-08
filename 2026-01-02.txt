@@ -1,0 +1,19 @@
+Date   : 2026-01-02  (Friday)
+Topics :
+  - Support and Resistance Levels
+  - Horizontal Price Zones
+  - Price Memory Concept
+
+What We Did:
+
+Studied support and resistance — the two most fundamental concepts in technical
+analysis. Support is a price level where buying interest is strong enough to
+prevent further decline; resistance is where selling pressure halts an advance.
+These levels form because traders remember past price reactions and act
+accordingly, creating a self-fulfilling effect.  Explored how to identify
+horizontal support and resistance zones on a price chart by looking for multiple
+price touches at the same level. Understood that the more times a level is
+tested without breaking, the stronger it becomes, and that a broken resistance
+often flips to become new support.  Practiced identifying these zones on
+historical NSE stock charts and noted how they align with round numbers and
+previous swing highs/lows.

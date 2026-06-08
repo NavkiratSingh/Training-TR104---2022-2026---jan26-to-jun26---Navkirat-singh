@@ -1,0 +1,16 @@
+Date   : 2026-05-09  (Saturday)
+Topics :
+  - API Testing Practice
+  - Request Validation
+  - Response Analysis
+  - QA Learning
+
+What We Did:
+
+Continued practicing API testing concepts using sample services and testing
+tools. Executed requests, analyzed responses, and verified application behavior
+under different testing conditions.  Reviewed common API testing challenges and
+discussed methods for improving coverage and accuracy. Participated in
+collaborative discussions related to quality assurance practices and project
+activities.  The exercises improved confidence in backend testing and
+strengthened understanding of modern API validation techniques.

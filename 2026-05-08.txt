@@ -1,0 +1,17 @@
+Date   : 2026-05-08  (Friday)
+Topics :
+  - Knowledge Transfer Session
+  - API Testing
+  - Project Activities
+  - Regression Suite
+
+What We Did:
+
+Attended knowledge transfer sessions focused on API testing practices and
+practical usage of testing tools. Reviewed real-world examples demonstrating how
+APIs are validated and monitored during software development.  Worked on
+project-related activities involving regression suite reviews and addressed
+comments raised during previous testing cycles. Discussed improvements that
+could enhance testing quality and maintainability.  The session combined
+theoretical learning with practical project exposure, helping strengthen overall
+testing skills.

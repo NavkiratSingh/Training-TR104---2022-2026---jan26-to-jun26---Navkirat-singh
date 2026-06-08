@@ -1,0 +1,19 @@
+Date   : 2026-03-11  (Wednesday)
+Topics :
+  - Strategy 2 Three-Month Return Calculation
+  - holdings_perf for Exploit Mode
+  - Past Price Lookup via DataFrame Filter
+
+What We Did:
+
+Implemented the three-month return calculation for each current holding, used in
+the EXPLOIT mode of slot filling. For each held stock, look up its price from
+the FINAL_BACKTEST_FILE DataFrame three months prior to the current date, then
+compute ret_3m = (current_price / past_price) - 1.  Used df[(df['NSE_Symbol'] ==
+sym) & (df['Month'] == past_date)]['Price'].values[0] with a try-except to
+handle months where the stock wasn't in the universe (newly listed or
+temporarily excluded). Fallback is ret_3m = -999 to push missing data to the
+bottom of the performance ranking.  Sorted holdings_perf by three-month return
+descending to identify the top-5 performing holdings. EXPLOIT mode then tries to
+find candidates in the same sector (Industry, CD_Industry, or segment) as these
+winners, reinforcing sectors that have shown recent relative strength.

@@ -1,0 +1,17 @@
+Date   : 2026-05-20  (Wednesday)
+Topics :
+  - Software Quality
+  - Testing Standards
+  - Documentation
+  - Review Activities
+
+What We Did:
+
+Studied software quality standards and reviewed best practices followed during
+testing activities. Learned how structured documentation contributes to
+traceability, accountability, and effective communication within development
+teams.  Participated in review activities involving test artifacts, reports, and
+execution records. Discussed methods for improving testing effectiveness and
+maintaining consistency across project deliverables.  The activities reinforced
+the importance of quality-focused development and continuous improvement in
+testing processes.

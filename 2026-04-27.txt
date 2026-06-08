@@ -1,0 +1,18 @@
+Date   : 2026-04-27  (Monday)
+Topics :
+  - Advanced Test Case Design
+  - Requirement Mapping
+  - Traceability Matrix
+  - QA Reviews
+
+What We Did:
+
+Focused on creating advanced test cases based on detailed business requirements.
+Learned how requirement mapping helps ensure complete test coverage and reduces
+the chances of missing critical functionality during testing.  Studied the
+concept of the Requirement Traceability Matrix (RTM) and understood how it
+connects requirements, test cases, and defects throughout the project lifecycle.
+Participated in review sessions where testing artifacts were evaluated for
+accuracy and completeness.  The activities improved understanding of structured
+testing practices and highlighted the importance of maintaining traceability
+between requirements and testing outcomes.

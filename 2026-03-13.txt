@@ -1,0 +1,19 @@
+Date   : 2026-03-13  (Friday)
+Topics :
+  - Timezone Handling in DatetimeIndex
+  - tz_localize(None) for Consistency
+  - Date Comparison Across Series
+
+What We Did:
+
+Addressed timezone inconsistency issues across the pipeline. yfinance sometimes
+returns data with UTC-localized DatetimeIndex (especially for recent data pulls)
+and sometimes timezone-naive. When comparing dates across different Series in
+pandas, a mix of tz-aware and tz-naive indices raises TypeError.  Applied
+tz_localize(None) after all yf.download() calls to strip timezone information:
+close_data.index = close_data.index.tz_localize(None). This normalizes all
+indices to timezone-naive, ensuring consistent date arithmetic and merge
+operations throughout the pipeline.  Also handled the edge case in Phase 5 where
+pd.Timestamp(sim_start) may or may not have timezone info depending on how
+Streamlit's date_input converts dates. Added explicit .tz_localize(None) on
+simulation timeline dates to ensure compatibility.

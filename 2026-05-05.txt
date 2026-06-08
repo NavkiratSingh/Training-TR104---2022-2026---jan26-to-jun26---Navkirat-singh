@@ -1,0 +1,16 @@
+Date   : 2026-05-05  (Tuesday)
+Topics :
+  - HTTP Methods
+  - GET and POST Requests
+  - API Validation
+  - Backend Testing
+
+What We Did:
+
+Focused on understanding commonly used HTTP methods including GET, POST, PUT,
+and DELETE. Reviewed how each method interacts with backend systems and supports
+different application functionalities.  Performed API validation exercises using
+sample endpoints and analyzed response structures returned by backend services.
+Discussed methods for verifying data integrity and ensuring application
+reliability through testing.  The activities enhanced practical knowledge of API
+communication and backend quality assurance techniques.

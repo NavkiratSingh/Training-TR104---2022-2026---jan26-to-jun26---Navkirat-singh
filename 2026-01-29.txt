@@ -1,0 +1,21 @@
+Date   : 2026-01-29  (Thursday)
+Topics :
+  - Streamlit Framework Introduction
+  - st.form() and Form Submission
+  - st.cache_data Decorator
+
+What We Did:
+
+Introduced Streamlit as the web application framework for the project UI.
+Studied its reactive execution model — every user interaction triggers a full
+script re-run from top to bottom, which requires careful state management.
+Implemented st.form() with form_submit_button to batch all user inputs and
+trigger computation only when the submit button is clicked, preventing premature
+re-runs as the user fills in fields. Designed the two-form structure: one form
+for Phase 1-4 scan parameters, another for Phase 5 portfolio simulation.
+Studied the @st.cache_data decorator — Streamlit's memoization system that
+caches function return values based on input arguments. Applied it to the
+run_phases_1_to_4() function to avoid re-running the expensive scan if the same
+parameters are submitted twice. Understood the implications: cached results
+persist across sessions and must be manually invalidated when source data
+changes.

@@ -1,0 +1,20 @@
+Date   : 2026-01-07  (Wednesday)
+Topics :
+  - RSI — Relative Strength Index
+  - RSI Formula and Interpretation
+  - Overbought and Oversold Zones
+
+What We Did:
+
+Introduced the Relative Strength Index (RSI), a momentum oscillator developed by
+J. Welles Wilder. RSI measures the speed and magnitude of recent price changes
+on a scale of 0 to 100. The standard calculation uses a 14-period lookback and
+compares average gains to average losses using an exponential smoothing
+approach.  Studied the formula: RSI = 100 - (100 / (1 + RS)), where RS = Average
+Gain / Average Loss. Learned that readings above 70 indicate overbought
+conditions (potential reversal or consolidation), while readings below 30
+indicate oversold conditions (potential bounce).  Critically, also studied
+counter-trend RSI usage: in strong trending stocks, RSI often stays in the 40-80
+range (bullish zone) without reaching true oversold levels. This led to the
+project's specific RSI filter of 65-87 — seeking stocks with strong momentum but
+not yet dangerously extended.

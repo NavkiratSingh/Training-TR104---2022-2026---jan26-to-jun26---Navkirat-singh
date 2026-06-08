@@ -1,0 +1,20 @@
+Date   : 2026-01-16  (Friday)
+Topics :
+  - Momentum Indicators Overview
+  - Rate of Change (ROC)
+  - Composite Momentum Scoring
+
+What We Did:
+
+Studied momentum indicators as a class — tools that measure the rate at which
+price is changing rather than the direction alone. Explored the Rate of Change
+(ROC) indicator: ROC = ((Current Close - Close N periods ago) / Close N periods
+ago) × 100. This is essentially the percentage return over a lookback period.
+Studied how combining multiple ROC lookback periods creates a more robust
+composite momentum signal. Research by Jegadeesh and Titman (1993) demonstrated
+that 12-month momentum (with a 1-month skip) predicts future returns. Frog-in-
+the-pan research showed shorter lookback periods add incremental signal.  This
+directly motivated the project's composite Momentum Score formula: 0.60 ×
+6-month return + 0.20 × 3-month return + 0.20 × 12-month return — weighting
+recent 6-month performance most heavily while incorporating both short-term and
+long-term signals.

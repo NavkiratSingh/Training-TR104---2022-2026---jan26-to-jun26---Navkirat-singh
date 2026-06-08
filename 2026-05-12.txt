@@ -1,0 +1,17 @@
+Date   : 2026-05-12  (Tuesday)
+Topics :
+  - API Test Scenarios
+  - Negative Testing
+  - Error Handling
+  - Response Validation
+
+What We Did:
+
+Studied different API test scenarios with a particular focus on negative testing
+techniques. Learned how invalid inputs, missing parameters, and incorrect
+requests can be used to verify the robustness of backend services.  Reviewed
+common error responses and understood how APIs communicate failures through
+status codes and response messages. Practiced validating error handling behavior
+and documenting observations during testing activities.  The session improved
+analytical thinking and provided practical experience in identifying weaknesses
+and edge cases within API implementations.

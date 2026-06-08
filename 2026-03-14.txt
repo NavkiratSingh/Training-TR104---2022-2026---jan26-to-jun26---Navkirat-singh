@@ -1,0 +1,19 @@
+Date   : 2026-03-14  (Saturday)
+Topics :
+  - Phase 1 RSI Filter Rationale
+  - 65-87 RSI Band Analysis
+  - Comparison with Standard 70+ Overbought
+
+What We Did:
+
+Conducted a deep-dive analysis of the RSI filter choice (65 < RSI < 87) in Phase
+1. The standard interpretation treats RSI > 70 as overbought (sell signal), but
+academic research and practitioner experience show that in trending stocks, RSI
+> 70 often indicates strong momentum rather than imminent reversal.  The lower
+bound of 65 ensures the stock has sufficient bullish momentum at breakout — RSI
+below 65 suggests the move lacks strength. The upper bound of 87 caps extreme
+RSI readings that often precede sharp short-term pullbacks even in strong
+uptrends — stocks with RSI > 87 are at risk of consolidating before continuing.
+Ran a sensitivity analysis: tested RSI bounds of [60, 90], [65, 87], and [70,
+85] on the same scan period. The [65, 87] band produced the highest median
+return per breakout signal, confirming its selection as the default parameter.

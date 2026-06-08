@@ -1,0 +1,20 @@
+Date   : 2026-03-21  (Saturday)
+Topics :
+  - Code Comments and Docstrings
+  - Section Header Block Comments
+  - In-line Logic Explanations
+
+What We Did:
+
+Conducted a thorough code documentation pass, adding docstrings and inline
+comments throughout the codebase. Added function-level docstrings to all major
+functions explaining: the purpose, parameters (with types and units), return
+value, and any important side effects (like writing to CSV).  Added section
+header block comments (===== STRATEGY 1 CACHED CORE LOGIC =====) to clearly
+delineate the major logical sections of the 600-line script. Within complex
+functions like run_phase_5_portfolio() and run_fundamental_portfolio(), added
+PHASE A/B/C/D comment headers matching the logic phases described in the
+documentation.  Wrote inline comments for non-obvious logic: the
+has_started_investing flag, the slot_capital[i] = proceeds line after a stop
+loss hit, and the dummy variable unpacking pattern. The goal is for the codebase
+to be understandable by a faculty evaluator without any oral explanation.

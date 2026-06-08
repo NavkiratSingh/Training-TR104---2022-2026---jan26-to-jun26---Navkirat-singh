@@ -1,0 +1,19 @@
+Date   : 2026-01-28  (Wednesday)
+Topics :
+  - Phase 4: Best-Per-Stock Deduplication
+  - idxmax() for Return Maximization
+  - CSV Pipeline Chain Testing
+
+What We Did:
+
+Implemented Phase 4 — filtering Phase 3 results to keep only the single best
+entry point per stock (the month with the highest return). Used pandas
+groupby('Stock')['Return_%'].idxmax() to find the row index of the maximum
+return for each stock, then selected those rows.  This deduplication step is
+important because a stock might have multiple valid breakout signals across the
+scan period; for backtesting purposes, keeping only the best entry avoids
+double-counting and creates a clean candidate list for portfolio simulation.
+Ran end-to-end pipeline tests for the full Phase 1 → 2 → 3 → 4 chain on a small
+subset of 20 stocks across a 2-year scan range. Verified CSV outputs at each
+phase for data integrity, confirmed column names, and ensured the buy/sell price
+calculations were correct by cross-checking against manual yfinance queries.

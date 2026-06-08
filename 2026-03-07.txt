@@ -1,0 +1,21 @@
+Date   : 2026-03-07  (Saturday)
+Topics :
+  - Backtesting Results Analysis
+  - Return Distribution Statistics
+  - Best and Worst Performing Months
+
+What We Did:
+
+Analyzed the backtesting results from the Phase 3 output CSV. Computed
+descriptive statistics on Return_% column: mean, median, standard deviation,
+10th and 90th percentiles. Found that the distribution is right-skewed (mean >
+median), consistent with momentum investing where a few large winners dominate
+and many small losers drag the average.  Identified the best and worst
+performing scan months by grouping Phase 1 results by Month and computing
+average return. Found that months immediately following market bottoms (e.g.,
+mid-2020 post-COVID crash) showed the highest average breakout returns,
+consistent with the theory that the best momentum setups form after prolonged
+consolidations during bear markets.  Also analyzed base age distribution: found
+that breakouts from bases aged 36-60 months showed higher average returns than
+shorter bases (24-35 months), supporting the design choice to require a minimum
+base age of 24 months.

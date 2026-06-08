@@ -1,0 +1,20 @@
+Date   : 2026-03-05  (Thursday)
+Topics :
+  - WARNINGS and LOGGING Suppression
+  - yfinance Noise Filtering
+  - Clean UI Output Strategy
+
+What We Did:
+
+Addressed the noisy output from yfinance: by default, yfinance prints download
+progress bars and various informational messages that clutter the Streamlit
+terminal and slow down the UI. Added warnings.simplefilter('ignore') and
+logging.getLogger('yfinance').setLevel(logging.CRITICAL) at the module level to
+suppress all yfinance output.  Also set progress=False in all yf.download()
+calls to disable the tqdm progress bar. In the Streamlit context, progress
+feedback is provided through the status_text placeholder instead, which is more
+visible and controllable than terminal output.  Reviewed all other potential
+warning sources: pandas PerformanceWarning (chained assignment), numpy
+RuntimeWarning (division by zero in RSI when avg_loss=0). Added specific filters
+for these in the warnings block. The result is a clean UI experience with no
+terminal noise.

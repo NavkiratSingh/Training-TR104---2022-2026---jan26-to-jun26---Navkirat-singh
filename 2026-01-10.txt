@@ -1,0 +1,19 @@
+Date   : 2026-01-10  (Saturday)
+Topics :
+  - Fibonacci Retracement Levels
+  - Golden Ratio in Markets
+  - Key Retracement Zones: 38.2%, 50%, 61.8%
+
+What We Did:
+
+Studied Fibonacci retracement — a tool based on the Fibonacci sequence and the
+golden ratio (0.618). When a stock makes a significant move, it often retraces a
+predictable portion of that move before continuing in the original direction.
+The key retracement levels are 23.6%, 38.2%, 50%, and 61.8%.  The 61.8% level
+(golden ratio) is considered the most significant. Many traders place buy orders
+near these levels expecting the prior trend to resume. Studied how to draw
+Fibonacci retracements from swing low to swing high (for uptrends) and how to
+identify high-probability bounce zones.  Connected this concept to the base
+formation in the project: a stock consolidating between the 38.2% and 61.8%
+retracement of a prior rally is essentially building a 'base' — the foundation
+for the next leg up.

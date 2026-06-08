@@ -1,0 +1,20 @@
+Date   : 2026-02-27  (Friday)
+Topics :
+  - Memory Optimization for Large Universes
+  - DataFrame Column Type Casting
+  - Pickle vs CSV Cache Tradeoffs
+
+What We Did:
+
+Addressed memory usage concerns for large-universe runs. The price DataFrame for
+500 stocks across 10 years of monthly data is approximately 60,000 cells —
+manageable in RAM but slow to reconstruct on every run.  Evaluated three caching
+strategies: (1) CSV export of the price DataFrame — slow to read/write for wide
+DataFrames; (2) Pickle serialization — fast binary format, preserves
+DatetimeIndex and dtypes exactly, but not human-readable; (3) Parquet format —
+columnar storage, fast, space-efficient. Chose pickle for simplicity given the
+academic project scope.  Implemented lazy cache loading: the fundamental
+pipeline Step 3 checks for CACHE_FILE existence before downloading. If cache
+exists, the download loop is skipped entirely and only Step 4 (strategy engine)
+runs. This reduces re-run time from ~2 hours to ~2 minutes for the full
+pipeline.

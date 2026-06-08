@@ -1,0 +1,21 @@
+Date   : 2026-02-04  (Wednesday)
+Topics :
+  - Strategy 2 Design Philosophy
+  - Fundamental + Momentum Hybrid Approach
+  - Operating Profit as Quality Filter
+
+What We Did:
+
+Began designing Strategy 2 — the Fundamental & Momentum Strategy, which adds a
+fundamental quality filter to the momentum framework. The core philosophy:
+momentum identifies when to buy, but fundamentals ensure you are buying a
+quality business rather than a speculative story.  Chose Operating Profit (OP)
+as the fundamental quality metric. The criterion: a stock qualifies only if its
+current year's operating profit exceeds the highest operating profit recorded in
+any of the previous 5 years — meaning the business is at an all-time high in
+earnings power. This is analogous to the concept of earnings acceleration.
+Designed the OPERATING PROFIT.xlsx input file structure: rows are stock symbols,
+columns are fiscal years. The get_excel_lookup_year() function maps a calendar
+month to the correct fiscal year (Indian FY runs April to March), and
+check_fundamentals() performs the all-time-high OP check for each stock-month
+combination.

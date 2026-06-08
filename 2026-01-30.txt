@@ -1,0 +1,20 @@
+Date   : 2026-01-30  (Friday)
+Topics :
+  - Phase 5: Portfolio Slot-Based Simulation Design
+  - Capital Allocation per Slot
+  - Activation Threshold Logic
+
+What We Did:
+
+Began designing Phase 5 — the portfolio simulation engine that operates the
+strategy forward in time using the Phase 4 candidate list. Chose a slot-based
+architecture: the portfolio has max_stocks fixed slots, each initialized with
+equal capital (initial_cap per slot). This simulates an equal-weight portfolio
+with fixed position sizing.  Designed the activation threshold logic: the
+simulation waits to deploy capital until the number of valid candidates (stocks
+meeting momentum and trend filters) reaches the act_thresh parameter. This
+prevents premature deployment into a weak market environment — a risk management
+feature.  Once activated, all slots are filled simultaneously with the top-
+momentum candidates. Subsequently, each month only empty slots are filled, plus
+an optional rotation: if the best available candidate has higher momentum than
+the weakest current holding, swap them.

@@ -1,0 +1,19 @@
+Date   : 2026-01-06  (Tuesday)
+Topics :
+  - Moving Averages — SMA and EMA
+  - Golden Cross and Death Cross
+  - Moving Average as Dynamic Support
+
+What We Did:
+
+Studied moving averages — one of the most widely used technical indicators. A
+Simple Moving Average (SMA) calculates the arithmetic mean of closing prices
+over a defined period. An Exponential Moving Average (EMA) gives more weight to
+recent prices, making it more responsive to new information.  Explored the
+Golden Cross (short-term MA crossing above long-term MA — bullish signal) and
+Death Cross (short-term MA crossing below long-term MA — bearish signal). These
+are widely followed by institutional traders and tend to be self-fulfilling on
+longer timeframes.  Studied how moving averages act as dynamic support and
+resistance levels — price often bounces off the 50-day or 200-day SMA in
+trending markets. This concept later informed the base formation logic in the
+backtesting engine.

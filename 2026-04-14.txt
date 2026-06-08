@@ -1,0 +1,20 @@
+Date   : 2026-04-14  (Tuesday)
+Topics :
+  - Software Testing Life Cycle
+  - Requirement Analysis
+  - QA Processes
+  - Test Documentation
+
+What We Did:
+
+Studied the Software Testing Life Cycle (STLC) and understood the various stages
+involved in planning, designing, executing, and closing testing activities.
+Discussed the relationship between development and testing teams and how quality
+assurance contributes to successful software delivery.  Reviewed project
+requirements and learned the importance of requirement analysis before creating
+test cases. Explored different testing artifacts and documentation used
+throughout the project lifecycle, including requirement documents, test plans,
+and execution reports.  Participated in project discussions and gained exposure
+to real-world QA workflows. The sessions helped build a strong foundation in
+testing methodologies and improved understanding of structured quality assurance
+practices followed in enterprise software projects.

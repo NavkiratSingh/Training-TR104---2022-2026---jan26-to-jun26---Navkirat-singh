@@ -1,0 +1,21 @@
+Date   : 2026-02-21  (Saturday)
+Topics :
+  - Error Handling Patterns in Data Pipelines
+  - bare except: continue Pattern
+  - Logging vs Silent Failure Tradeoffs
+
+What We Did:
+
+Reviewed the error handling strategy used throughout the pipeline. Most per-
+stock processing uses bare except: continue to silently skip any stock that
+fails data download, resampling, or calculation. This is appropriate for a bulk
+scan (where a few failures out of 500 stocks are acceptable) but would be
+inappropriate for a production trading system.  Discussed the tradeoff between
+silent failure and error logging. Added status_text updates for high-level
+progress but did not implement per-stock error logging to avoid filling the
+Streamlit UI with noise. For a production system, logging to a file with
+logging.getLogger() would be the correct approach.  Reviewed specific failure
+modes: yfinance network timeouts, empty DataFrames for suspended stocks,
+KeyError when a month is not in a resampled index, and ZeroDivisionError in RSI
+calculation when all price changes in one direction are zero. Each is handled by
+the blanket except wrapper.

@@ -1,0 +1,25 @@
+Date   : 2026-03-31  (Tuesday)
+Topics :
+  - Final GitHub Push and Repository Cleanup
+  - Tag v1.0.0 Release
+  - Project Retrospective and Learnings
+
+What We Did:
+
+Performed the final GitHub push for the project submission. Tagged the
+repository as v1.0.0 — the submission version. Verified the README renders
+correctly on GitHub with all sections, code blocks, and the architecture
+overview. Confirmed the .gitignore is correctly excluding all large data files
+and output files.  Wrote a brief project retrospective in the README's 'Lessons
+Learned' section: (1) Survivorship bias is the most dangerous backtesting
+pitfall — the monthly universe CSV was the most important design decision; (2)
+yfinance data quality requires significant preprocessing (manual splits,
+timezone normalization, MultiIndex handling); (3) Streamlit's cache system is
+powerful but requires careful parameter design to avoid stale cache hits; (4)
+The composite momentum score's weight distribution (60-20-20) significantly
+impacts signal quality.  Reflected on the full 3-month journey: from studying
+candlestick charts in Week 1 to delivering a production-ready multi-strategy
+backtesting engine with a web UI, academic documentation, and a comprehensive
+test suite. The project successfully demonstrates the application of
+quantitative finance principles, software engineering practices, and data
+engineering to real-world Indian equity markets.

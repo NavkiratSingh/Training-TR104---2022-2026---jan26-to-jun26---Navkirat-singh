@@ -1,0 +1,20 @@
+Date   : 2026-02-28  (Saturday)
+Topics :
+  - Delisting Handling in Portfolio
+  - 🛑 DELISTED Sentinel Value
+  - slot_capital Reset on Delist
+
+What We Did:
+
+Implemented robust delisting handling in Strategy 2's portfolio simulation. Each
+month, before any buy/sell logic, check whether each held stock's symbol is
+present in the current month's universe DataFrame. If a stock is not found
+(NSE_Symbol not in month_df.index), it is treated as delisted.  On delist,
+slot_capital[i] is set to 0 (the position value is lost — a realistic worst-case
+assumption for delisted stocks), slots[i] is set to None, and the event is
+logged in the decision log with Action='SELL (DELISTED)'. The matrix cell shows
+'🛑 DELISTED' and the stop_loss_mask records it for visual flagging.  Setting
+slot_capital to 0 rather than to the last known value is a conservative
+assumption: delisted stocks are often worthless or have very poor liquidity, so
+full loss is assumed. This can be toggled to use the last known value if a more
+optimistic assumption is preferred.

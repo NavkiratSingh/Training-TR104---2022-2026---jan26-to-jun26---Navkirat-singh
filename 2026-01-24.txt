@@ -1,0 +1,20 @@
+Date   : 2026-01-24  (Saturday)
+Topics :
+  - Causal Peak Detection Algorithm
+  - Backward Valid Peaks Logic
+  - Base Age Calculation
+
+What We Did:
+
+Designed the backward_valid_peaks() function — the algorithmic heart of the
+Phase 1 breakout detection. A 'peak' is defined as a monthly close that is
+higher than all closes in a symmetric window of peak_lookback months on both
+sides (left and right), creating a local maximum.  The backward scan starts from
+the current month and moves backward in time, collecting peaks that fall within
+a valid price band: between lower_band_pct (70%) of the current open and the
+current close. The scan stops when it encounters a peak at or above the current
+close — because that would mean price hasn't actually broken out yet.  A valid
+breakout requires at least 2 such peaks, ensuring a proper multi-point base has
+formed. The earliest valid peak's index defines the base_start_idx, and base_age
+is calculated as t - base_start_idx in monthly bars. This must be ≥ 24 months (2
+years) for the breakout to qualify.

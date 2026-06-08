@@ -1,0 +1,19 @@
+Date   : 2026-06-06  (Saturday)
+Topics :
+  - Training Summary
+  - QA Concepts Review
+  - Project Learnings
+  - Knowledge Consolidation
+
+What We Did:
+
+Concluded the training period by reviewing the major software testing and
+quality assurance concepts learned throughout the project. Revisited topics
+including manual testing, API testing, regression testing, defect management,
+documentation practices, and quality standards.  Participated in discussions
+summarizing project experiences, challenges encountered, and solutions
+implemented during the training journey. Reflected on the progression from
+foundational testing concepts to practical project execution activities.  The
+final review highlighted the skills and knowledge gained over the course of the
+training and provided valuable insights into professional software testing and
+quality assurance practices.

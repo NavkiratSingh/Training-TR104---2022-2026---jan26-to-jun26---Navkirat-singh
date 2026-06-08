@@ -1,0 +1,17 @@
+Date   : 2026-05-26  (Tuesday)
+Topics :
+  - API Validation
+  - Response Verification
+  - Testing Techniques
+  - Quality Assurance
+
+What We Did:
+
+Focused on validating API functionality and ensuring that responses matched
+business requirements. Reviewed different testing techniques used to verify data
+accuracy, response structures, and service reliability under various scenarios.
+Executed test cases covering both positive and negative conditions and analyzed
+returned results for consistency. Discussed common API issues and approaches for
+improving backend stability and performance.  The session strengthened practical
+testing skills and enhanced understanding of API validation methodologies used
+in professional environments.

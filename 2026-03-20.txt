@@ -1,0 +1,20 @@
+Date   : 2026-03-20  (Friday)
+Topics :
+  - GitHub Commit History Structuring
+  - Meaningful Commit Messages
+  - Branch Strategy for Academic Projects
+
+What We Did:
+
+Organized the GitHub commit history to clearly tell the story of the project's
+development. Structured commits by pipeline phase: initial data infrastructure,
+Phase 1 scanner, Phase 2-3 momentum confirmation, Phase 4 deduplication, Phase 5
+portfolio simulation, Strategy 2 fundamental engine, Streamlit UI, and
+documentation.  Wrote descriptive commit messages following the conventional
+commits format: 'feat: add RSI filter to Phase 1 breakout scanner', 'fix:
+resolve MultiIndex column flatten issue in yfinance download', 'docs: add README
+with installation instructions'. This creates a readable audit trail of design
+decisions.  For the academic submission, branched the main branch into
+'submission/midterm' and 'submission/final' to preserve point-in-time snapshots.
+This allows the evaluating faculty to check out the exact state of the codebase
+at the time of each submission.

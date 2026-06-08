@@ -1,0 +1,17 @@
+Date   : 2026-05-30  (Saturday)
+Topics :
+  - Weekly Review
+  - API Testing
+  - Regression Activities
+  - Knowledge Consolidation
+
+What We Did:
+
+Concluded the week by reviewing major testing concepts covered during recent
+sessions. Revisited API testing workflows, regression testing practices, defect
+management procedures, and documentation standards.  Participated in discussions
+aimed at consolidating knowledge and clarifying doubts related to project
+activities. Reviewed practical examples encountered during testing and reflected
+on lessons learned throughout the week.  The review session provided an
+opportunity to strengthen core quality assurance concepts and prepare for
+upcoming project responsibilities.

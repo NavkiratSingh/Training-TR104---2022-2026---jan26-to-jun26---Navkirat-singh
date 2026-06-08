@@ -1,0 +1,21 @@
+Date   : 2026-02-07  (Saturday)
+Topics :
+  - Sector Trigger Logic Design
+  - Proportional Threshold Rules
+  - howBuy Column Generation
+
+What We Did:
+
+Designed the sector trigger mechanism — the key differentiator of Strategy 2.
+The logic: if a sufficient proportion of stocks within a sector are showing
+momentum (momentum score 50-300), the entire sector is 'triggered' and all
+stocks in it become eligible for purchase, even those without individual
+momentum confirmation.  Implemented tiered thresholds: for small sectors (2-6
+stocks), require at least 2 in breakout; for larger sectors (>6 stocks), require
+≥50% in breakout. Applied independently across all three classification systems
+(Industry, CD_Industry, segment), creating three sets of triggered sectors.
+Generated the howBuy column: for each stock, check whether any of its three
+sector classifications are triggered and list which ones ('Industry',
+'CD_Industry', 'segment', or combinations). A stock with howBuy = 'no' can only
+enter the portfolio during the BUILD phase; in MAINTAIN phase, only stocks with
+at least one trigger are eligible.

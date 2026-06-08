@@ -1,0 +1,19 @@
+Date   : 2026-02-20  (Friday)
+Topics :
+  - normalize_symbol() Utility Function
+  - NSE Ticker Format Standardization
+  - Symbol Cleaning Across Pipeline
+
+What We Did:
+
+Reviewed and documented the normalize_symbol() utility function used throughout
+the pipeline. The function handles three cases: (1) symbols already ending in
+.NS — returned as-is; (2) symbols ending in .BO — returned as-is; (3) all other
+symbols — .NS suffix appended. Input is stripped of whitespace and uppercased.
+This normalization is applied to every stock symbol entering the pipeline from
+CSV files, ensuring consistent ticker format for yfinance queries. Without
+normalization, symbols like 'reliance' or 'RELIANCE ' would fail silently with
+empty download results.  Traced the symbol flow through all pipeline stages:
+from monthly_universe_main.csv → normalize_symbol() → yf.download() → all phase
+outputs. Confirmed that output CSVs always store normalized symbols, so Phase 2
+inputs to Phase 3 are consistently formatted.

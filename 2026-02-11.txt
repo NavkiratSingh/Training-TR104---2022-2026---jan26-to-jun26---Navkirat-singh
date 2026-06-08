@@ -1,0 +1,20 @@
+Date   : 2026-02-11  (Wednesday)
+Topics :
+  - Strategy 2 Portfolio: BUILD vs MAINTAIN Phase Transition
+  - has_portfolio_filled Flag
+  - Phase Architecture Design
+
+What We Did:
+
+Designed the two-phase portfolio architecture for Strategy 2. The BUILD phase
+operates until all max_stocks slots are filled for the first time. During BUILD,
+any stock passing the market cap filter and having 'yes' fundamentals is
+eligible — no sector trigger required. Stocks are selected by highest momentum
+score.  Once has_portfolio_filled becomes True (triggered when
+len(owned_symbols) >= max_stocks), the portfolio enters MAINTAIN phase. In
+MAINTAIN, replacements must satisfy the sector trigger requirement (howBuy !=
+'no'), momentum must be in the breakout zone, and industry concentration limits
+apply (max_ind parameter).  This two-phase design reflects a real portfolio
+management approach: in the initial deployment phase, fill positions with the
+best available quality stocks; in steady state, only rotate into positions that
+have sector-level confirmation — a higher bar that reduces noise trades.

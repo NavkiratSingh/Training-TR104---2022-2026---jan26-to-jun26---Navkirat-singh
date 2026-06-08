@@ -1,0 +1,18 @@
+Date   : 2026-04-16  (Thursday)
+Topics :
+  - Functional Testing
+  - Boundary Value Analysis
+  - Equivalence Partitioning
+  - Test Design Techniques
+
+What We Did:
+
+Studied functional testing concepts and explored various test design techniques
+used to improve testing efficiency. Learned how Equivalence Partitioning helps
+reduce redundant test cases while maintaining adequate test coverage.  Explored
+Boundary Value Analysis and understood why software defects frequently occur at
+input boundaries. Applied these techniques to sample application scenarios and
+discussed expected outcomes for different test conditions.  Participated in
+practical exercises involving test case creation and validation. The activities
+strengthened analytical thinking and provided hands-on experience in designing
+effective and efficient software tests.

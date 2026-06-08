@@ -1,0 +1,16 @@
+Date   : 2026-06-02  (Tuesday)
+Topics :
+  - API Testing Practice
+  - Response Analysis
+  - Validation Techniques
+  - Backend Testing
+
+What We Did:
+
+Focused on backend testing activities involving API requests, response analysis,
+and data validation. Reviewed request parameters and examined how different
+inputs influenced application behavior.  Executed multiple testing scenarios and
+verified the correctness of returned data. Discussed common testing challenges
+and explored methods for improving API reliability and consistency.  The session
+strengthened understanding of backend quality assurance processes and practical
+API testing techniques.

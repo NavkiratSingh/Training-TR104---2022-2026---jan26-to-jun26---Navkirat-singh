@@ -1,0 +1,21 @@
+Date   : 2026-03-24  (Tuesday)
+Topics :
+  - Full System Integration Test
+  - Strategy 1 + Strategy 2 Parallel Run
+  - Output File Completeness Check
+
+What We Did:
+
+Conducted a comprehensive integration test running both strategies end-to-end on
+the full NSE Top 500 universe from 2020-01 to 2024-06. Verified all output files
+were generated correctly: phase1 through phase4 CSVs, phase5 Excel matrix,
+merged_historical_data.xlsx, master CSV, enriched backtest CSV, and both
+portfolio matrix Excel files (SL and No-SL variants).  Checked output file sizes
+for reasonableness: Phase 1 CSV should have thousands of rows for a 4-year scan;
+Phase 3 should be smaller (only confirmed momentum signals); Phase 4 should have
+one row per unique stock. Found and fixed a race condition where Phase 5 started
+before Phase 4 had finished writing — added explicit file existence check.
+Timed the full pipeline: Phase 1-4 scan took approximately 45 minutes on 500
+stocks (network-bound by yfinance API calls); Strategy 2 pipeline took
+approximately 2 hours on first run (market cap fetching) and 5 minutes on
+subsequent runs (cache hit).

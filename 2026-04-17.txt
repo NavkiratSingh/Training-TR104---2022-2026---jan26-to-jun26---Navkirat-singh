@@ -1,0 +1,18 @@
+Date   : 2026-04-17  (Friday)
+Topics :
+  - Regression Testing
+  - Smoke Testing
+  - Sanity Testing
+  - Test Execution
+
+What We Did:
+
+Learned about different levels and types of software testing, including Smoke
+Testing, Sanity Testing, and Regression Testing. Discussed the objectives of
+each testing approach and the situations in which they are commonly applied
+during software releases.  Participated in test execution activities and
+reviewed sample testing workflows. Explored how regression testing helps
+maintain application stability after new changes are introduced into the system.
+Reviewed execution results, defect reports, and testing observations. The
+session provided practical insights into maintaining software quality throughout
+continuous development and deployment cycles.

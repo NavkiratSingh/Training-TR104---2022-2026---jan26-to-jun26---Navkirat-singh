@@ -1,0 +1,17 @@
+Date   : 2026-04-29  (Wednesday)
+Topics :
+  - Functional Validation
+  - Test Execution
+  - Defect Reporting
+  - Project Testing
+
+What We Did:
+
+Continued functional testing activities by executing prepared test cases and
+validating application behavior against documented requirements. Reviewed test
+results and verified expected outputs across different testing scenarios.
+Identified observations during testing and practiced documenting findings using
+standard defect reporting techniques. Discussed the importance of reproducible
+bug reports and accurate communication with development teams.  The day's
+activities provided hands-on experience in test execution and reinforced
+practical software testing concepts.

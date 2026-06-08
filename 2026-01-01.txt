@@ -1,0 +1,20 @@
+Date   : 2026-01-01  (Thursday)
+Topics :
+  - Introduction to Technical Analysis
+  - Candlestick Chart Basics
+  - OHLC Data Structure
+
+What We Did:
+
+Started the training period with a foundational session on technical analysis —
+the discipline of studying price and volume data to forecast future price
+movements. Understood the difference between fundamental analysis (studying
+financials) and technical analysis (studying price action), and why both are
+relevant to a quantitative trading project.  Studied candlestick charts in
+detail. Each candle encodes four data points for a given time period: Open,
+High, Low, and Close (OHLC). The body (real body) shows the range between open
+and close, while the wicks (shadows) show the full High-Low range. A green/white
+candle indicates close > open (bullish), and a red/black candle indicates close
+< open (bearish).  Finally, explored how yfinance downloads OHLC data for NSE
+stocks using the .NS ticker suffix, and looked at the structure of a raw daily
+price DataFrame including its DatetimeIndex.

@@ -1,0 +1,19 @@
+Date   : 2026-03-26  (Thursday)
+Topics :
+  - Streamlit UI Final Polish
+  - Button Labels and Form Instructions
+  - Responsive Layout Testing
+
+What We Did:
+
+Finalized the Streamlit UI for the project submission. Updated all button labels
+to be descriptive: 'Run Phases 1-4 (Full Scan)' rather than just 'Submit'. Added
+instructional caption text below each form explaining what each parameter
+controls and its default value rationale.  Added success/error message feedback
+for all form submissions. Used st.success() with emoji for completion messages
+and st.error() for exceptions, with the actual error message included for
+debugging. Used st.spinner() context managers to show loading animations during
+long computations.  Tested the layout on different screen widths. The wide
+layout works well on 1920px monitors; on 1280px monitors, the Phase 5 date
+columns overflow. Added a note in the README that a minimum 1440px screen width
+is recommended for comfortable use of the portfolio matrix preview.

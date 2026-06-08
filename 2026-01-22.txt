@@ -1,0 +1,18 @@
+Date   : 2026-01-22  (Thursday)
+Topics :
+  - RSI Implementation from Scratch
+  - EWM-based Wilder Smoothing
+  - Pandas Series Operations
+
+What We Did:
+
+Implemented the RSI calculation from scratch in Python rather than using a
+third-party TA library. This was done to ensure full transparency and control
+over the calculation, and to avoid external library version dependencies.  Used
+Wilder's original smoothing method implemented via pandas .ewm(alpha=1/period,
+adjust=False).mean() — this produces the exponentially smoothed average gain and
+loss series that matches the standard RSI definition exactly.  Tested the
+implementation against known values from TradingView for NSE stocks, confirming
+accuracy. Also wrote unit tests comparing the compute_rsi() function output to
+manually calculated values for a 5-period RSI on a small synthetic price series.
+The function was then integrated into the monthly data pipeline.

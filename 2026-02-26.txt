@@ -1,0 +1,20 @@
+Date   : 2026-02-26  (Thursday)
+Topics :
+  - Strategy 2 Sector Trigger Validation
+  - howBuy Column Testing
+  - Edge Cases: Empty Sectors, Zero Stocks
+
+What We Did:
+
+Validated the sector trigger logic in Strategy 2 by running the pipeline on a
+single month (2023-06) and manually computing the trigger conditions for three
+sample sectors. Confirmed that the thresholds (≥2 for small sectors, ≥50% for
+large sectors) correctly identify triggered sectors.  Tested edge cases: (1) A
+sector with only 1 stock in the universe — the threshold requires ≥2, so it can
+never trigger (correct behavior — avoid single-stock sector signals); (2) A
+sector with 0 breakout stocks — triggered = False (correct); (3) A stock present
+in the universe but missing from the fundamental file — check_fundamentals()
+returns 'no' (safe fallback).  Also validated the howBuy column: confirmed that
+a stock can have multiple triggers listed (e.g., 'Industry, CD_Industry') and
+that the portfolio logic correctly uses str.lower().str.contains() to check for
+any of the three trigger types in the howBuy string.

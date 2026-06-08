@@ -1,0 +1,19 @@
+Date   : 2026-03-04  (Wednesday)
+Topics :
+  - Streamlit Form Parameter Validation
+  - Input Range Checks
+  - User-Friendly Error Messages
+
+What We Did:
+
+Added input validation to the Streamlit forms to catch user errors before
+expensive pipeline runs. Validated: date format (YYYY-MM) for start/end month
+fields, logical ordering (start < end), sell date not before end month, minimum
+capital > 0, activation threshold ≤ max_stocks.  Used try/except around
+datetime.strptime() to catch malformed date strings and display st.error()
+messages inline rather than letting the exception propagate to the main run
+function. This provides immediate feedback without triggering a full pipeline
+run.  Also added defensive checks inside the pipeline functions themselves: if
+Phase 4 output is empty or doesn't exist, Phase 5 raises a FileNotFoundError
+with a clear message rather than producing a silent empty output. This fail-fast
+behavior makes debugging easier.

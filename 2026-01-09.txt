@@ -1,0 +1,19 @@
+Date   : 2026-01-09  (Friday)
+Topics :
+  - Bollinger Bands
+  - Standard Deviation and Volatility
+  - Squeeze and Expansion Patterns
+
+What We Did:
+
+Studied Bollinger Bands — a volatility indicator consisting of a middle band
+(20-period SMA) and two outer bands placed two standard deviations above and
+below the middle band. The width of the bands expands during high volatility and
+contracts during low volatility (called a 'squeeze').  Explored how price tends
+to 'walk the bands' during strong trends, staying near the upper band in
+uptrends. A band squeeze followed by a sharp expansion often signals the
+beginning of a significant directional move — an important precursor to breakout
+setups.  Practiced identifying squeeze setups on NSE stock charts and noted how
+they often align with consolidation bases that eventually lead to breakouts —
+directly relevant to the base formation detection logic in Phase 1 of the
+backtesting engine.

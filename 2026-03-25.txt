@@ -1,0 +1,20 @@
+Date   : 2026-03-25  (Wednesday)
+Topics :
+  - Parameter Sensitivity Analysis
+  - RSI Bounds, Momentum Threshold, Base Age
+  - Robustness Testing
+
+What We Did:
+
+Conducted parameter sensitivity analysis to understand how robust the strategy's
+performance is to changes in key parameters. Varied RSI bounds (±5 from
+default), momentum threshold (80, 100, 120), base age minimum (18, 24, 30
+months), and activation threshold (6, 8, 10 stocks) one at a time while holding
+others constant.  Found that the strategy is most sensitive to the momentum
+threshold (Phase 3 score ≥ 100): lowering to 80 significantly increased signal
+count but reduced average return per signal; raising to 120 reduced signal count
+while maintaining average return. The base age minimum showed moderate
+sensitivity: 24 months appears to be a sweet spot balancing signal count and
+quality.  RSI bounds showed lower sensitivity within a ±5 range, confirming that
+the 65-87 band is not overfit to a specific value. Documented all sensitivity
+results in the midterm report's Appendix section.

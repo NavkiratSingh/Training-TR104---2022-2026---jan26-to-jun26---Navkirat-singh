@@ -1,0 +1,19 @@
+Date   : 2026-04-20  (Monday)
+Topics :
+  - Test Management Tools
+  - Defect Tracking
+  - Project Workflow
+  - QA Collaboration
+
+What We Did:
+
+Explored the role of test management and defect tracking tools in modern
+software development environments. Learned how testing activities, execution
+results, and defect reports are maintained throughout the project lifecycle.
+Studied defect management workflows and understood how issues are logged,
+assigned, prioritized, and monitored until resolution. Discussed the importance
+of communication between testers, developers, and project stakeholders.
+Participated in project workflow discussions and reviewed examples of
+collaborative problem-solving within QA teams. The session provided valuable
+exposure to industry-standard quality assurance processes and team coordination
+practices.

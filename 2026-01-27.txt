@@ -1,0 +1,19 @@
+Date   : 2026-01-27  (Tuesday)
+Topics :
+  - Phase 2: Target List Extraction
+  - Phase 3: Momentum Confirmation Layer
+  - Buy-Month Shift Logic (0–3 month window)
+
+What We Did:
+
+Implemented Phase 2 — extracting the unique (Month, Stock) pairs from Phase 1
+results into a clean target list. This decouples the raw breakout scan from the
+momentum confirmation step, allowing Phase 3 to re-download fresh data and apply
+additional filters.  In Phase 3, for each breakout event, implemented a forward-
+shift loop: starting from the breakout month t0, check momentum scores for t0,
+t0+1, t0+2, t0+3. The first month where momentum_score >= 100 becomes the actual
+buy_month. This 'patience window' allows for breakouts that need one to three
+months to confirm their momentum before entry.  Stored both Breakout_Month and
+Buy_Month in the Phase 3 output — an important distinction. The buy price is the
+monthly close of the Buy_Month, and the sell price is the daily close nearest to
+the fixed sell_date_fixed parameter.

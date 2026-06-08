@@ -1,0 +1,18 @@
+Date   : 2026-04-21  (Tuesday)
+Topics :
+  - Defect Life Cycle
+  - Bug Prioritization
+  - Severity Levels
+  - QA Best Practices
+
+What We Did:
+
+Focused on understanding the complete defect life cycle and the various stages a
+defect passes through before closure. Learned how defects are identified,
+reported, verified, and resolved in professional software development
+environments.  Discussed the difference between defect severity and priority and
+reviewed examples demonstrating how business impact influences bug
+prioritization. Explored common quality assurance best practices followed during
+testing activities.  Participated in review sessions involving defect reports
+and testing observations. The activities improved understanding of effective
+defect management and quality assurance standards.

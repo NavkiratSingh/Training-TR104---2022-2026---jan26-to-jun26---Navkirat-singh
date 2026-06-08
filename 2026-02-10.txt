@@ -1,0 +1,20 @@
+Date   : 2026-02-10  (Tuesday)
+Topics :
+  - Strategy 2 Engine: Month-by-Month Scan
+  - Valid Universe Filtering per Month
+  - Momentum and Market Cap Joint Filter
+
+What We Did:
+
+Implemented the core month-by-month scan loop in run_fundamental_pipeline(). For
+each month in the backtest range, first filter the universe to only stocks
+present in monthly_universe_main.csv for that month. Then, for each eligible
+stock, fetch its price and momentum score from the pre-downloaded cache.
+Applied two joint filters: Meets_Min_MCap (market cap above threshold) and
+momentum in range [50, 300] — the latter defining the 'breakout zone'. A
+momentum score below 50 indicates too little momentum; above 300 suggests
+potential mean reversion risk or data anomaly.  Also called check_fundamentals()
+for each stock, passing the computed lookup fiscal year. The per-month results
+are assembled into a DataFrame, sector trigger logic is applied, and the howBuy
+column is computed. All months are concatenated and saved to
+fully_enriched_backtest.csv.

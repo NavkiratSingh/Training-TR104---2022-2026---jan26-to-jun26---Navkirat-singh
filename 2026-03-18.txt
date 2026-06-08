@@ -1,0 +1,20 @@
+Date   : 2026-03-18  (Wednesday)
+Topics :
+  - Methodology Section Writing
+  - Five-Phase Pipeline Description
+  - Academic Language and Passive Voice
+
+What We Did:
+
+Wrote the detailed Methodology section for the project synopsis, describing the
+five-phase pipeline in formal academic language. Phase 1: Raw breakout scanning
+using causal peak detection with RSI and turnover filters. Phase 2: Target list
+extraction. Phase 3: Momentum confirmation with composite scoring. Phase 4:
+Best-entry deduplication. Phase 5: Slot-based portfolio simulation.  Applied
+academic writing conventions: passive voice ('the algorithm was designed to
+detect'), hedged language ('results suggest that'), and precise quantitative
+descriptions ('a minimum base age of 24 monthly bars was required to qualify as
+a valid consolidation base').  Also described Strategy 2's unique features: the
+fiscal-year-adjusted operating profit filter, the three-source sector
+classification system, and the BUILD-MAINTAIN phase transition with Explore-
+Exploit slot filling.

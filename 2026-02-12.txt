@@ -1,0 +1,21 @@
+Date   : 2026-02-12  (Thursday)
+Topics :
+  - Forced Churn Logic (min_buys)
+  - Weakest Holding Sell for Rotation
+  - Explore vs Exploit Strategy for Slot Filling
+
+What We Did:
+
+Implemented forced churn: each month in MAINTAIN phase, the system checks how
+many empty slots exist. If fewer than min_buys slots are empty (meaning not
+enough organic turnover from stop losses or delisting), it force-sells the
+min_buys - empty_count weakest holdings by momentum, creating artificial
+vacancies for fresh buys. This ensures minimum portfolio activity each month.
+Implemented the Explore vs Exploit alternating fill strategy: for odd slots in
+the fill queue, use EXPLORE mode — find candidates from sector classifications
+not yet represented in the portfolio's lifetime history (lifetime_cd,
+lifetime_ind, lifetime_seg sets). For even slots, use EXPLOIT mode — reinforce
+sectors where current holdings have performed best (top 5 three-month
+returners).  This alternating pattern balances diversification (explore new
+sectors) with concentration in proven sectors (exploit winners), a portfolio
+construction principle inspired by multi-armed bandit algorithms.

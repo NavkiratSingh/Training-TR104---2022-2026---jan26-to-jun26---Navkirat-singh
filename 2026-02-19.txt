@@ -1,0 +1,19 @@
+Date   : 2026-02-19  (Thursday)
+Topics :
+  - draw_stage2_preview() Helper Function
+  - Mixed-Type DataFrame Fix (PyArrow)
+  - Excel Preview with astype(str)
+
+What We Did:
+
+Implemented the draw_stage2_preview() helper for the portfolio matrix Excel
+files. Used pd.read_excel() to load the output file and st.dataframe() to render
+it in the UI within an expander widget.  Encountered and resolved a critical
+PyArrow compatibility issue: the portfolio matrix DataFrame contains mixed types
+(strings like 'RELIANCE.NS | 2450.30 | Val: 12500.00' and numeric values like
+portfolio totals in the same column). PyArrow, used by Streamlit's dataframe
+renderer, raises a TypeError on mixed-type columns.  Fixed by converting the
+entire DataFrame to strings before display: df_p5.astype(str). This sacrifices
+the ability to sort numerically in the preview but ensures reliable rendering
+regardless of column content. Added a try-except wrapper with st.error() to
+surface any remaining load errors gracefully.

@@ -1,0 +1,17 @@
+Date   : 2026-05-16  (Saturday)
+Topics :
+  - Knowledge Transfer Session
+  - API Concepts
+  - Testing Practices
+  - Project Learning
+
+What We Did:
+
+Attended knowledge transfer sessions focused on strengthening understanding of
+API concepts and testing practices. Reviewed examples demonstrating how APIs are
+integrated into enterprise applications and validated during development.
+Participated in project discussions and clarified doubts related to testing
+workflows, execution strategies, and quality assurance responsibilities. The
+collaborative environment encouraged active learning and practical problem-
+solving.  The session helped consolidate previously learned concepts and
+prepared for more advanced testing activities.
